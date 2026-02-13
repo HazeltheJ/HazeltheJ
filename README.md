@@ -19,14 +19,12 @@ I enjoy working across the full stack — from low-level C programming to modern
 - ☁️ **AWS Certified Cloud Practitioner**
 - 🌱 Currently leveling up on: system programming & cloud architecture
 - 🎯 Looking for: an internship / work-study opportunity
-
----
-
 ### 🛠️ Tech Stack
 
 **Systems & Low-level**
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Shell](https://img.shields.io/badge/Shell-121011?style=flat-square&logo=gnu-bash&logoColor=white)
 
@@ -47,16 +45,4 @@ I enjoy working across the full stack — from low-level C programming to modern
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
----
-
-### 🚀 Featured Projects (42)
-
-| Project | Description | Tech |
-|--------|-------------|------|
-| [**Minishell**](https://github.com/YourName/minishell) | Bash-like shell built from scratch — process management, pipes, redirections | C |
-| [**Philosophers**](https://github.com/YourName/philosophers) | Classic dining philosophers problem — multithreading & synchronization | C, Threads |
-| [**Push_swap**](https://github.com/YourName/push_swap) | Sorting algorithm with a limited set of operations and minimal moves | C |
-| [**Libft**](https://github.com/YourName/libft) | Custom C standard library reimplementation | C |
-
----
 
